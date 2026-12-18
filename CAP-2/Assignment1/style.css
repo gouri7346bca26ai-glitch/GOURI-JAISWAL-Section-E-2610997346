@@ -1,0 +1,80 @@
+* {
+    color: darkgrey;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #eaf2f8;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 750px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+#main-heading {
+    background-color: lightblue;
+    text-align: center;
+    padding: 25px;
+    border-radius: 10px;
+    font-size: 32px;
+    color: #183b63;
+}
+
+h1, p {
+    background-color: lightgrey;
+}
+
+p {
+    color: darkgreen;
+    padding: 10px;
+    border-radius: 6px;
+    line-height: 1.6;
+}
+
+.intro {
+    text-align: center;
+    font-size: 17px;
+    background-color: transparent;
+}
+
+.event-info {
+    background-color: lightyellow;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+    border-left: 6px solid #e5b93f;
+}
+
+.event-info h2 {
+    color: #183b63;
+    text-align: center;
+}
+
+.event-name {
+    color: blue;
+    font-weight: bold;
+}
+
+.venue {
+    color: red;
+    font-weight: bold;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer p {
+    background-color: transparent;
+    font-weight: bold;
+    color: #183b63;
+}

@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Food Ordering System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <p class="tagline">✦ FRESH & DELICIOUS ✦</p>
+            <h1>Foodie Corner</h1>
+            <p class="subtitle">
+                Good Food, Great Mood!
+            </p>
+        </header>
+
+        <section class="menu-section">
+
+            <p class="section-label">OUR SPECIAL MENU</p>
+            <h2>Explore Our Food Menu</h2>
+
+            <p class="description">
+                Choose your favourite food and enjoy a delicious meal.
+            </p>
+
+            <div class="food-grid">
+
+                <div class="food-card">
+                    <span class="food-icon">🍕</span>
+                    <h3>Pizza</h3>
+                    <p>Item ID: 101</p>
+                    <p class="price">₹250</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="food-card">
+                    <span class="food-icon">🍔</span>
+                    <h3>Burger</h3>
+                    <p>Item ID: 102</p>
+                    <p class="price">₹150</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="food-card">
+                    <span class="food-icon">🍝</span>
+                    <h3>Pasta</h3>
+                    <p>Item ID: 103</p>
+                    <p class="price">₹180</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="food-card">
+                    <span class="food-icon">🥪</span>
+                    <h3>Sandwich</h3>
+                    <p>Item ID: 104</p>
+                    <p class="price">₹120</p>
+                    <span class="available">Available</span>
+                </div>
+
+                <div class="food-card">
+                    <span class="food-icon">🍰</span>
+                    <h3>Cake</h3>
+                    <p>Item ID: 105</p>
+                    <p class="price">₹220</p>
+                    <span class="available">Available</span>
+                </div>
+
+            </div>
+
+            <button onclick="placeOrder()">
+                Place Your Order ✦
+            </button>
+
+        </section>
+
+        <section id="result" class="result-section">
+
+            <p class="section-label">ORDER DETAILS</p>
+            <h2>Your Billing Summary ♡</h2>
+
+            <div id="output"></div>
+
+        </section>
+
+        <footer>
+            <p>Foodie Corner | Online Food Ordering Practical 08</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

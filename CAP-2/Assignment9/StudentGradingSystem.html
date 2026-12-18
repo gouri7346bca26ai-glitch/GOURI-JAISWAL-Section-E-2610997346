@@ -1,0 +1,157 @@
+ 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Grading System</title>
+
+    <style>
+        body {
+            background-color: #F3F1FA;
+            font-family: Arial, sans-serif;
+            color: #203B68;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .container {
+            background-color: white;
+            width: 400px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px #DCD5EA;
+        }
+
+        h1 {
+            background-color: #203B68;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        p {
+            color: #80649E;
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            margin: 10px;
+            border: 1px solid #C9BBDD;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: #F5D96F;
+            color: #203B68;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background-color: #80649E;
+            color: white;
+        }
+
+        #result {
+            background-color: #F3F1FA;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Grading System</h1>
+
+        <p>Enter your details to calculate your grade.</p>
+
+        <input type="text" id="name" placeholder="Enter Student Name">
+
+        <input type="number" id="marks" placeholder="Enter Marks (0-100)">
+
+        <br>
+
+        <button onclick="calculateGrade()">Calculate Grade</button>
+
+        <div id="result"></div>
+
+    </div>
+
+
+    <script>
+
+        function calculateGrade() {
+
+ 
+            let studentName = document.getElementById("name").value;
+            let studentMarks = Number(document.getElementById("marks").value);
+
+            let grade;
+
+
+            if (studentName.trim() === "") {
+
+                document.getElementById("result").innerHTML =
+                    "Please enter student name.";
+
+            }
+
+            else if (document.getElementById("marks").value === "" ||
+                     studentMarks < 0 || studentMarks > 100) {
+
+                document.getElementById("result").innerHTML =
+                    "Please enter marks between 0 and 100.";
+
+            }
+
+
+            else {
+
+                if (studentMarks >= 90) {
+                    grade = "A+";
+                }
+
+                else if (studentMarks >= 80) {
+                    grade = "A";
+                }
+
+                else if (studentMarks >= 70) {
+                    grade = "B";
+                }
+
+                else if (studentMarks >= 60) {
+                    grade = "C";
+                }
+
+                else if (studentMarks >= 40) {
+                    grade = "D";
+                }
+
+                else {
+                    grade = "Fail";
+                }
+
+
+                document.getElementById("result").innerHTML =
+                    "<h3>Result Summary</h3>" +
+                    "Student Name: " + studentName + "<br><br>" +
+                    "Marks Obtained: " + studentMarks + "<br><br>" +
+                    "Grade: " + grade;
+
+            }
+
+        }
+
+    </script>
+
+</body>
+</html>
